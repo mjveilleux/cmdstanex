@@ -1,0 +1,11 @@
+/ebin
+/deps
+erl_crash.dump
+*.ez
+/_build
+/doc
+mix.lock
+TODO
+*.txt
+priv/
+.idea/
